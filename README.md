@@ -91,14 +91,15 @@ Create cours_work_file.txt with the following CSV format:
 
 | Main Menu | Admin Dashboard | Search Results |
 |-----------|-----------------|----------------|
-| (add screenshot) | (add screenshot) | (add screenshot) |
+| ![Main Menu](screenshots/main_menu.png) | ![Admin Dashboard](screenshots/admin_dashboard.png) | ![Search Result](screenshots/search_results.png) |
 
 ## Project Structure
-
+```text
 tour-package-system/
 ├── main.cpp                 # Entry point with all logic
 ├── cours_work_file.txt      # CSV data storage
 └── README.md
+```
 
 ## Menu Structure
 
